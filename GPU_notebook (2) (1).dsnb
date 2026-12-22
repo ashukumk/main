@@ -125,7 +125,7 @@
           "# however MNIST images are 28 x 28. The third axis is expanded and repeated 3 ",
           "# times to make image sizes 28 x 28 x 3. It will be then resized at the first ",
           "# layer of the model to 224 x 224 x 3.",
-          "",
+          "# Test by Rajeev",
           "ssl._create_default_https_context = ssl._create_unverified_context",
           "(x_train, y_train), (x_test, y_test) = tf.keras.datasets.mnist.load_data()",
           "x_train = tf.pad(x_train, [[0, 0], [2,2], [2,2]])/255",
